@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "zd.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": ["ClientMixin", "InteractionMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
